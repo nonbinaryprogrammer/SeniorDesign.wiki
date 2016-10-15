@@ -1,0 +1,5 @@
+This past week the Hephaestus project team accomplished several important milestones. We completed our first presentation to the RockSat-X organizers and took a group picture to start raising funding. We are also starting to narrow down our design for the final payload.
+
+Because the mechanical and electrical design of the project is not yet finalized, the software team has not yet had any important responsibilities. The electrical team is forbidden from using a device like a Raspberry Pi or an Arduino, so they have decided to use an AVR microcontroller. Amber and I have not used one of these devices, although Helena has. Amber and I will need to start doing research on programming for these devices. We will be using C to program the microcontroller. We won't be able to write any code until the electrical design (i.e. inputs and outputs) are finalized, but we can start creating a software design of how we want the software to work.
+
+No problems have been encountered yet.
