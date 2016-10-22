@@ -1,0 +1,5 @@
+Similar to week 3's blog post, this past week the Hephaestus Software Team did not have any major responsibilities. We attended the Hephaestus team meetings where the mechanical and electrical designs are still being worked out. We are going to have more communication with the Electrical Engineering team to determine the computing platform and computation restrictions. We also began working out budget numbers.
+
+This next week we will be creating several presentations. I will be partly responsible for a 6 minute 40 second presentation to compete for a $1,000 cash prize. Other fundraising efforts are also in progress. We will also be meeting with the Colorado Space Grant committee for our next presentation for them. We will also need to start working on revising our Problem Statement and start drafting our Requirements document and any other documentation we need.
+
+Currently, the software team is blocked by the electrical team. Until they finalize a design, we cannot start coding. We will be in communication with them, however, to determine what considerations they need to take for the design. 
