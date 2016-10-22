@@ -1,1 +1,1 @@
-[Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Week-4-Blog-Update)
+[Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-4)
