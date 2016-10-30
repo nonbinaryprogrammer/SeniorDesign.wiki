@@ -1,0 +1,1 @@
+This week we refined our problem statement and created a rough draft of the Requirements document. I was unavailable to attend our weekly meeting,  but I did attend the first budget committee meeting. 
