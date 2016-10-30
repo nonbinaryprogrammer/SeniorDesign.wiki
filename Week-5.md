@@ -2,4 +2,4 @@
 
 [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-5)
 
-[Michael Humphrey]()
+[Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Blog-Autumn-Week-5)
