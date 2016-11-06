@@ -1,4 +1,4 @@
-[Amber Horvath]()
+[Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-6)
 
 [Helena Bales]()
 
