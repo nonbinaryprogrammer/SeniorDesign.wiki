@@ -1,4 +1,5 @@
-\# Week 7
+# Week 7
+
 ## Project Update 5
 
 ## Progress
