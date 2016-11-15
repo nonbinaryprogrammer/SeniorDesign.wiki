@@ -1,0 +1,5 @@
+Last week we developed the requirements of our system a lot. We explored technologies that we want to use and confirmed many details with the robotics and electronics team about the requirements of the payload. For me, last week was spent primarily going to meetings, relaying information to teammates, and doing research into potential technologies we can use.
+
+Next week, we will hopefully begin implementation of the software. I need to set up a meeting with the electrical team. I can't remember what they want to talk about but we definitely meet as a team with them. Most likely all of the CS team won't be able to make it, and this is a challenge we will need to overcome. 
+
+Problems I encountered included finding adequate solutions for the telemetry technology. I thought it would be easy to find several solutions we could use, but it turns out that most of the solutions I found were not compatible with our system for one reason or another. Mostly because none of them actually dealt with the transmission of the data itself, but what it did with the telemetry after it was collected. Other reasons were that they were implemented in the wrong language.
