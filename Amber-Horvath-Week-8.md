@@ -1,0 +1,1 @@
+This week, we finalized our Tech Review. Most of the week I was out of town, but we are setting up our relations with the EE team for next term and figuring out meeting times for our larger group next term.
