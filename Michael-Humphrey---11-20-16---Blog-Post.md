@@ -2,4 +2,4 @@ Last week I helped start our Design Document. We've created the structure for th
 
 Next week we need to finalize the details of how we want to control the payload arm. This will probably mean writing an API that we want the Electrical team to implement. We also need to prepare for the CDR coming up in a couple of weeks. This means we need to fill out the slides the Software team is responsible for. There will probably be other work for this presentation that we will tackle as it comes up.
 
-No problems so far.
+No problems this week.
