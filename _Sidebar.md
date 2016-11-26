@@ -1,4 +1,4 @@
-**[Fall 2016](https://github.com/balesh2/SeniorDesign/wiki/Fall-2016)**
+# [Fall 2016](https://github.com/balesh2/SeniorDesign/wiki/Fall-2016)
 
 1. [Week 3](https://github.com/balesh2/SeniorDesign/wiki/Week-3)
 
@@ -16,7 +16,7 @@
 
 * [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Week-4-Blog-Post-Michael-Humphrey)
 
-3. [Week 5](https://github.com/balesh2/SeniorDesign/wiki/Week-5]
+## [Week 5](https://github.com/balesh2/SeniorDesign/wiki/Week-5)
 
 * [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-3)
 
@@ -24,31 +24,46 @@
 
 * [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Blog-Autumn-Week-5)
 
-4. [Week 6](https://github.com/balesh2/SeniorDesign/wiki/Week-6]
-** [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-4)
-** [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-6)
-** [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Blog-Post-Week-6)
+## [Week 6](https://github.com/balesh2/SeniorDesign/wiki/Week-6)
 
-* [Week 7](https://github.com/balesh2/SeniorDesign/wiki/Week-7)
-** [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-5)
-** [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-7)
-** [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey---11-20-16---Blog-Post)
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-4)
 
-* (Week 8](https://github.com/balesh2/SeniorDesign/wiki/Week-8]
-** [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-6)
-** [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-8)
-** [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey---Week-8---Blog-post)
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-6)
 
-* (Week 9](https://github.com/balesh2/SeniorDesign/wiki/Week-9]
-** [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-7)
-** [Amber Horvath]()
-** [Michael Humphrey]()
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Blog-Post-Week-6)
 
-* (Week 10](https://github.com/balesh2/SeniorDesign/wiki/Week-10]
-** [Helena Bales]()
-** [Amber Horvath]()
-** [Michael Humphrey]()
+## [Week 7](https://github.com/balesh2/SeniorDesign/wiki/Week-7)
 
-**Winter 2017**
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-5)
 
-**Spring 2017**
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-7)
+
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey---11-20-16---Blog-Post)
+
+## [Week 8](https://github.com/balesh2/SeniorDesign/wiki/Week-8)
+
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-6)
+
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-8)
+
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey---Week-8---Blog-post)
+
+## [Week 9](https://github.com/balesh2/SeniorDesign/wiki/Week-9)
+
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-7)
+
+* [Amber Horvath]()
+
+* [Michael Humphrey]()
+
+## [Week 10](https://github.com/balesh2/SeniorDesign/wiki/Week-10)
+
+* [Helena Bales]()
+
+* [Amber Horvath]()
+
+* [Michael Humphrey]()
+
+# Winter 2017
+
+# Spring 2017
