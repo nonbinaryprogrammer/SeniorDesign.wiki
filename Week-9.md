@@ -2,4 +2,4 @@
 
 [Amber Horvath]()
 
-[Michael Humphrey]()
+[Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Week-9-Blog-post-of-awesome-and-cool)
