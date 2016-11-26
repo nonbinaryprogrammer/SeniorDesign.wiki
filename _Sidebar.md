@@ -54,7 +54,7 @@
 
 * [Amber Horvath]()
 
-* [Michael Humphrey]()
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Week-9-Blog-post-of-awesome-and-cool)
 
 ### [Week 10](https://github.com/balesh2/SeniorDesign/wiki/Week-10)
 
