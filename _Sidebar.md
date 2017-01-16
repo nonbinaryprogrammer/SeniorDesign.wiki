@@ -64,6 +64,6 @@
 
 * [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Week-10-Blog-Post)
 
-## Winter 2017
+## [Winter 2017](https://github.com/balesh2/SeniorDesign/wiki/Winter-2017)
 
 ## Spring 2017
