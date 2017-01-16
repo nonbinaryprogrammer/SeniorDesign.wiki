@@ -1,1 +1,1 @@
-Week 1
+[Week 1](https://github.com/balesh2/SeniorDesign/wiki/WWeek-1)
