@@ -1,1 +1,1 @@
-Amber Horvath
+[Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Update-1)
