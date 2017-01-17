@@ -66,9 +66,9 @@
 
 ## [Winter 2017](https://github.com/balesh2/SeniorDesign/wiki/Winter-2017)
 
-### [Week 1](https://github.com/balesh2/SeniorDesign/wiki/WWeek-1)
+### [Week 1](https://github.com/balesh2/SeniorDesign/wiki/Week-1)
 
-* [Helena Bales]()
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-9)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Update-1)
 
