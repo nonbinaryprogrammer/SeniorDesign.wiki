@@ -58,7 +58,7 @@
 
 ### [Week 10](https://github.com/balesh2/SeniorDesign/wiki/Week-10)
 
-* [Helena Bales]()
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-8)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Week-10)
 
