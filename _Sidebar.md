@@ -72,6 +72,10 @@
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Update-1)
 
-* [Michael Humphrey]()
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey---Winter-Week-3)
+
+### [Week 3](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-3)
+
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey---Winter-Week-3)
 
 ## Spring 2017
