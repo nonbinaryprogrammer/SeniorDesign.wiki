@@ -1,3 +1,0 @@
-This week we got the code from the EE's for interfacing with the microcontroller. I also did research on SD card interfaces with microcontrollers that we are now using to write data from the microcontroller to an SD card. This code will be up on Github once we translate it from the Atmega 16 pins to the Atmega 64 (which we are using).
-
-Problems this week have included traveling and teammates not showing up and sharing information. We could have made more progress on this last week, but unfortunately it did not happen.
