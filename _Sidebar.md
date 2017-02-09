@@ -84,4 +84,8 @@
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-3-and-4)
 
+### [Week 5] (https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-5)
+
+*[Amber Horvath] (https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-3-and-4)
+
 ## Spring 2017
