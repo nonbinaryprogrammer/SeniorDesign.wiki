@@ -76,17 +76,23 @@
 
 ### [Week 3](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-3)
 
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-10)
+
 * [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey---Winter-Week-3)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-2)
 
 ### [Week 4](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-4)
 
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-11)
+
 * [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Winter-Week-4)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-3-and-4)
 
 ### [Week 5] (https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-5)
+
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-12)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-3-and-4)
 
