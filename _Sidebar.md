@@ -100,4 +100,6 @@
 
 ### [Week 6](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-6)
 
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-6-Update)
+
 ## Spring 2017
