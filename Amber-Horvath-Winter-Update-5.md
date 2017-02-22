@@ -1,0 +1,5 @@
+This week was focused primarily on prepping for our big STR presentation. This is a presentation where we review our subsystem testing for the RockSat-X group in Colorado. The meeting was at 6 AM on Friday and required us to prepare a whole bunch of slides for a slideshow. We also met with Dr. Smart to learn more about preparing our C-Space for pathing the arm's movement and determining what are and aren't legal movements for the arm.
+
+Next week we shall work on the presentation for this class. Fortunately, we can lift a lot of the work we did last week so it shouldn't be too cumbersome. I will also be meeting with the EE's on Friday to work on testing the SD Card implementation and also continue work on the code for moving the arm.
+
+Blockers this week were the fact that I was running a study at IBM so I was out of town most of the weekend and could not do work for this since I was busy preparing for that. This should not be a problem now that the study is concluded.
