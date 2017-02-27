@@ -7,3 +7,5 @@
 [Week 5](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-5)
 
 [Week 6](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-6)
+
+[Week 7](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-7)
