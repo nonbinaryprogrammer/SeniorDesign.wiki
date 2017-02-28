@@ -2,4 +2,4 @@
 
 [Michael Humphrey]()
 
-[Helena Bales]()
+[Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-14)
