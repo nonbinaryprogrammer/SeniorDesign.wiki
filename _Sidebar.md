@@ -108,7 +108,7 @@
 
 ### [Week 7](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-6)
 
-* [Helena Bales]()
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-14)
 
 * [Michael Humphrey]()
 
