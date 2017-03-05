@@ -2,4 +2,4 @@
 
 * [Michael Humphrey]()
 
-* [Amber Horvath]()
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-7)
