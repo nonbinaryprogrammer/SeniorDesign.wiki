@@ -122,4 +122,13 @@
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-7)
 
+### [Week 9](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-9)
+
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-16)
+
+* [Michael Humphrey]()
+
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-8)
+
+
 ## Spring 2017
