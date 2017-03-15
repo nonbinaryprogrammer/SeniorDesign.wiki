@@ -90,7 +90,7 @@
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-3-and-4)
 
-### [Week 5] (https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-5)
+### [Week 5](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-5)
 
 * [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-12)
 
