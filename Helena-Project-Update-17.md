@@ -30,47 +30,79 @@ Finally, we will be completing the Expo poster next week as we got an extension 
 
 #### Poster Sections
 Panel 1 - Achieving Detailed Autonomous Movement in Space
+
 Panel 1 - a - Building the Configuration Space
+
 Panel 1 - a - i - Creating the Configuration Space from Real Space Data
+
 Panel 1 - b - Pathfinding in an IR 4 Configuration Space
+
 Panel 1 - b - i - Dijkstra's Algorithm
+
 Panel 1 - c - Accuracy and Obstacle Avoidance
+
 Panel 1 - c - i - Accuracy
+
 Panel 1 - c - ii - Obstacle Avoidance
+
 Panel 2 - A Rocket-Mounted Autonomous Robotic Arm for Construction in Space
+
 Panel 2 - a - Hephaestus Mission
+
 Panel 2 - b - Mission Success Criteria
+
 Panel 2 - b - i - Minimum Success Criteria
+
 Panel 2 - b - ii - Maximum Success Criteria
+
 Panel 2 - c - Software Overview
+
 Panel 2 - c - i - Overview
+
 Panel 2 - c - ii - Telemetry
+
 Panel 2 - c - iii - Data Storage
+
 Panel 3 - Programmatics
+
 Panel 3 - a - Launch Details
+
 Panel 3 - b - Sponsors
 
 
 #### Section Assignments
 1 - Helena
+
 2 - a - Amber
+
 2 - b - Amber
+
 2 - c - i - Michael and Amber
+
 2 - c - ii - Michael
+
 2 - c - iii - Amber
+
 3 - a - Michael
+
 3 - b - Michael
 
 #### Images
 1 - Landscape - Pathfinding through IR4 Graphic
+
 2 - Landscape - Hephaestus Payload
+
 3 - Portrait - ???
+
 4 - Landscape - Team Photo
 
 #### Image Assignments
 1 - Helena
+
 2 - Amber
+
 3 - Amber/Michael
+
 4 - Michael
 
 
