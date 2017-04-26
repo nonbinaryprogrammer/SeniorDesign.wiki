@@ -1,5 +1,5 @@
 No progress this week.
 
-Same as last week.
+Finish implementing telemetry.
 
 No blockers.
