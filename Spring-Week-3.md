@@ -1,1 +1,1 @@
-[Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Spring-Week-3/Michael-Humphrey-Spring-Week-3)
+[Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-3)
