@@ -4,17 +4,25 @@
 
 * [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-18)
 
-* [Amber Horvath]()
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Spring-1)
 
-* [Michael Humphrey]()
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-1)
 
 ### [Week 2](https://github.com/balesh2/SeniorDesign/wiki/Spring-Week-2)
 
 * [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-19)
 
-* [Amber Horvath]()
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Spring-2)
 
-* [Michael Humphrey]()
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-2)
+
+### [Week 3](https://github.com/balesh2/SeniorDesign/wiki/Spring-Week-3)
+
+* [Helena Bales]()
+
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Spring-3)
+
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-3)
 
 ## [Winter 2017](https://github.com/balesh2/SeniorDesign/wiki/Winter-2017)
 
