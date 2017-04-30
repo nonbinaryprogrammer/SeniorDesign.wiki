@@ -1,0 +1,5 @@
+This week I am making sure me and my team is ready for expo. I am following up with important people and assignments to make sure everything is complete and deadlines are being met. This includes but is not limited to making finals edits on our poster, getting out client's signature for the poster, submitting the poster, and making sure everyone has signed the necessary forms for expo.
+
+I have completed both the video and telemetry components. I have only the data processing component left to implement as my portion of the project, but that is currently blocked until we receive further instruction from NASA. I have nothing left to implement for this project. I will spend the next week getting ready for expo and working on my presentation.
+
+I am waiting for after Integration testing with Wallops and we receive the format of telemetry data. Then the implementation of the data processing component can begin. I will not be directly working on this component, but rather guiding James on implementing the component.
