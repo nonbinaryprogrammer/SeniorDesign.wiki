@@ -24,6 +24,14 @@
 
 * [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-3)
 
+### [Week 4](https://github.com/balesh2/SeniorDesign/wiki/Spring-Week-4)
+
+* [Helena Bales]()
+
+* [Amber Horvath]()
+
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-4)
+
 ## [Winter 2017](https://github.com/balesh2/SeniorDesign/wiki/Winter-2017)
 
 ### [Week 1](https://github.com/balesh2/SeniorDesign/wiki/Week-1)
