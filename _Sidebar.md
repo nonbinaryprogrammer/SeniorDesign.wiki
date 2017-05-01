@@ -28,7 +28,7 @@
 
 * [Helena Bales]()
 
-* [Amber Horvath]()
+* [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Spring-4)
 
 * [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-4)
 
