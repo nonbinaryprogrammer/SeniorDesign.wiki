@@ -64,13 +64,13 @@
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-3-and-4)
 
-* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-5)
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Winter-Week-5)
 
 ### [Week 6](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-6)
 
 * [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-13)
 
-* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Michael-Humphrey-Spring-Week-6-Update)
+* [Michael Humphrey](https://github.com/balesh2/SeniorDesign/wiki/Winter-Week-6-Update)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Winter-Update-5)
 
