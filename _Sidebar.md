@@ -18,7 +18,7 @@
 
 ### [Week 3](https://github.com/balesh2/SeniorDesign/wiki/Spring-Week-3)
 
-* [Helena Bales]()
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-20)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Spring-3)
 
@@ -26,7 +26,7 @@
 
 ### [Week 4](https://github.com/balesh2/SeniorDesign/wiki/Spring-Week-4)
 
-* [Helena Bales]()
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-21)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Spring-4)
 
@@ -34,7 +34,7 @@
 
 ### [Week 5](https://github.com/balesh2/SeniorDesign/wiki/Spring-Week-5)
 
-* [Helena Bales]()
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-22)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Spring-5)
 
@@ -42,7 +42,7 @@
 
 ### [Week 6](https://github.com/balesh2/SeniorDesign/wiki/Spring-Week-6)
 
-* [Helena Bales]()
+* [Helena Bales](https://github.com/balesh2/SeniorDesign/wiki/Helena-Project-Update-23)
 
 * [Amber Horvath](https://github.com/balesh2/SeniorDesign/wiki/Amber-Horvath-Spring-6)
 
